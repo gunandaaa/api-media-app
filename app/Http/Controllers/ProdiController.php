@@ -36,7 +36,7 @@ class ProdiController extends Controller
     {
         // validasi form
         $validator = Validator::make($request->all(), [
-            'nama_prodi' => 'required',
+            'nama' => 'required',
             'singkatan' => 'required'
         ]);
 
@@ -110,7 +110,7 @@ class ProdiController extends Controller
 
         // validasi form
         $validator = Validator::make($request->all(), [
-            'nama_prodi' => 'required',
+            'nama' => 'required',
             'singkatan' => 'required'
         ]);
 

@@ -10,7 +10,7 @@ class Prodi extends Model
     protected $primaryKey = 'prodi_id';
 
     protected $fillable = [
-        'nama_prodi',
+        'nama',
         'singkatan'
     ];
 
